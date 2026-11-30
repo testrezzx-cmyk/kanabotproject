@@ -6,7 +6,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 from dotenv import load_dotenv
 
-from backend import api_client as api
+import api_client as api
 from backend import db
 from products import CATALOG, PRICES, USD_KZT, USD_RUB, RESET_RULES
 
